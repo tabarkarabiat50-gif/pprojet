@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>اكادمية المواصفات</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: white;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .image-buttons {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .image-buttons img {
+            width: 390px;
+            height: 90px;
+            object-fit: fill;
+            border-radius: 10px;
+            cursor: pointer;
+            border: 3px solid transparent;
+        }
+
+        .content {
+            font-size: 18px;
+            line-height: 2;
+            color: #333;
+            width: 820px;
+            padding: 0 20px;
+            text-align: right;
+            position: fixed;
+            top: calc(50% + 70px);
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .content ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .content ul li {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 4px 0;
+        }
+
+        .content ul li::before {
+            content: "•";
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .content p {
+            text-align: justify;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="image-buttons">
+        
+        <img src="public/Artboard 5 (2).png" onclick="showParagraph()">
+        <img src="public/Artboard 4.png" onclick="showList()">
+    </div>
+
+    <div id="cardContent" class="content"></div>
+
+    <script>
+        function showParagraph() {
+            document.getElementById("cardContent").innerHTML = `
+                <p>يهدف هذا البرنامج إلى تعريف المتدرب بالموازين غير التلقائية وإجراءات التحقق الخاصة بها، من خلال توضيح المفاهيم الأساسية، ومكونات الميزان، وفئات الدقة المختلفة، إضافة إلى شرح أدوات وإجراءات التحقق والمعايرة وفق المتطلبات والمواصفات المعتمدة. كما يركز البرنامج على تنمية المعرفة العملية لدى المتدرب في تنفيذ الاختبارات الفنية المختلفة، مثل اختبار الدقة، واختبار التكرارية، واختبار لا مركزية الحمولة، واختبار أداء وسيلة الطرح، بهدف ضمان دقة القياس وتحقيق العدالة والنزاهة في المعاملات التجارية.</p>
+            `;
+        }
+
+        function showList() {
+    document.getElementById("cardContent").innerHTML = `
+        <div style="display:flex; justify-content:center; gap:60px; text-align:right;">
+
+            <!-- العمود الأول -->
+            <ul style="list-style:disc; padding-right:20px;">
+                <li>التعرف على مفهوم الموازين غير التلقائية واستخداماتها.</li>
+                <li>التمييز بين مكونات الميزان ووظيفة كل جزء.</li>
+                <li>معرفة فئات دقة الموازين غير التلقائية.</li>
+                <li>فهم الرموز والتعاريف الخاصة بلوحة بيانات الميزان.</li>
+                <li>التعرف على أدوات التحقق والمعايرة المستخدمة.</li>
+            </ul>
+
+            <!-- العمود الثاني -->
+            <ul style="list-style:disc; padding-right:20px;">
+                <li>معرفة أنواع إجراءات التحقق المختلفة.</li>
+                <li>تنفيذ العمليات التمهيدية قبل الاختبارات.</li>
+                <li>تطبيق اختبار الدقة وخطوات حسابه.</li>
+                <li>تطبيق اختبار التكرارية واختبار لا مركزية الحمولة.</li>
+                <li>التعرف على اختبار أداء وسيلة الطرح واختبار التثبت من الخاصية.</li>
+                <li>معرفة علامات الحماية وفقدان صلاحية التحقق الدوري.</li>
+            </ul>
+
+        </div>
+    `;
+}
+        
+    </script>
+
+</body>
+
+</html>
